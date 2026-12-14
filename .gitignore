@@ -9,3 +9,61 @@ venv/
 logs/
 *.log
 .pytest_cache/
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Database
+*.sql
+*.db
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+temp/
+tmp/
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Database
+*.sql
+*.db
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# Temporary files
+temp/
+tmp/
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
